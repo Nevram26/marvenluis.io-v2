@@ -80,5 +80,7 @@ test("page copy has no coaching wording and no em dashes", () => {
   renderAt("/");
   const text = document.body.textContent;
   expect(text).not.toMatch(/coach/i);
+  expect(text).not.toMatch(/eduverse/i); // unreleased product, keep it off the site
+  expect(text).not.toMatch(/startup|e-learning/i); // owner: MetaWatt is not described as a startup
   expect(text).not.toContain("—");
 });
