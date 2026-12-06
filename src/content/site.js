@@ -30,7 +30,7 @@ export const work = [
     role: "Software Engineer",
     company: "MetaWatt",
     dates: "June 2026 to present",
-    context: "AI-native startup. EduVerse e-learning platform: React frontend and NestJS REST API on Prisma and PostgreSQL/Supabase.",
+    context: "React frontend and NestJS REST API on Prisma and PostgreSQL/Supabase.",
     points: [
       "Built authentication, multi-school tenant isolation, real-time notifications, certificate issuance and file uploads across the React frontend and the NestJS API (70 merged PRs).",
       "Secured the API with global auth guards, tenant-scoped data access and strict JWT verification, with an HTTP regression test for each rejection case.",
@@ -111,7 +111,7 @@ export const projects = [
 
 export const about = {
   paragraphs: [
-    "I'm a full-stack developer with paid experience on three development teams since November 2025: MetaWatt, an AI-native e-learning startup; Esca, a government-funded agtech platform; and Panpacific University's Wagtail CMS. I work across React and React Native frontends, NestJS and Django backends, and PostgreSQL/Supabase.",
+    "I'm a full-stack developer with paid experience on three development teams since November 2025: MetaWatt; Esca, a government-funded agtech platform; and Panpacific University's Wagtail CMS. I work across React and React Native frontends, NestJS and Django backends, and PostgreSQL/Supabase.",
     "Most of my recent work is the part users only notice when it breaks: authentication, keeping each school's data separate, safe writes when two people act at once, and migrations that survive real data.",
   ],
   lookingFor: "Teams shipping useful software, with code review, shared ownership and room to grow.",
